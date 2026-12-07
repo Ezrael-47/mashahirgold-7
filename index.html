@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f0b08">
+  <meta name="description" content="طلای مشاهیر — زرگری دست‌ساز در اهواز. طلا، به روایت تو.">
+  <title>طلای مشاهیر — درخشش به روایت تو</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,300;1,9..144,400&family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="page-frame" aria-hidden="true">
+    <i class="pf-corner tl"></i>
+    <i class="pf-corner tr"></i>
+    <i class="pf-corner bl"></i>
+    <i class="pf-corner br"></i>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <div class="loader" id="loader" aria-label="در حال بارگذاری">
+    <div class="loader-inner">
+      <span class="loader-mark" aria-hidden="true">✦</span>
+      <span class="loader-brand">طلای <b>مشاهیر</b></span>
+      <span class="loader-rule" aria-hidden="true"></span>
+      <span class="loader-caption">در حال روشن‌کردن چراغ‌ها</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span class="brand-text">طلای <b>مشاهیر</b></span>
+    </a>
+
+    <nav>
+      <a href="#collection">کالکشن</a>
+      <a href="#story">قصه</a>
+      <a href="#visit">دیدار</a>
+    </nav>
+
+    <a class="header-cta" href="https://www.instagram.com/mashahirgold/"
+       target="_blank" rel="noopener noreferrer">
+      اینستاگرام <span>↗</span>
+    </a>
+  </header>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><i></i> زرگری دست‌ساز · اهواز</span>
+
+        <h1 class="hero-title">
+          درخشش،<br>
+          به <em>روایتِ</em><br>
+          تو.
+        </h1>
+
+        <p class="hero-lede">
+          زرگری دست‌ساز در اهواز. در طلای مشاهیر، هر قطعه از یک ایده شروع
+          می‌شود — ایده‌ای که با سلیقه‌ی تو کامل می‌شود و سال‌ها می‌ماند.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">
+            دیدن کالکشن <span>↓</span>
+          </a>
+          <a class="btn btn-ghost" href="#story">قصه‌ی ما</a>
+        </div>
+
+        <ul class="hero-facts">
+          <li><span>۱۸</span>عیار</li>
+          <li><span>۱۰۰٪</span>ساخت دست</li>
+          <li><span>∞</span>سفارشی‌سازی</li>
+        </ul>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="hero-sun" aria-hidden="true"></div>
+
+        <div class="hero-frame">
+          <i class="corner tl"></i>
+          <i class="corner tr"></i>
+          <i class="corner bl"></i>
+          <i class="corner br"></i>
+          <img src="Logo1.png" alt="نشانه‌ی طلای مشاهیر"
+               onerror="this.style.opacity='0'">
+        </div>
+
+        <span class="hero-badge">EST · AHVAZ</span>
+        <span class="hero-note">دست‌ساز · طلا ۱۸</span>
+      </div>
+
+      <div class="hero-meta">
+        <span>اهواز · گلستان، نبش دی</span>
+        <span id="persian-clock">…</span>
+        <span>هر قطعه، یک روایت</span>
+      </div>
+    </section>
+
+    <!-- ==================== MARQUEE ==================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>طلای مشاهیر</span><i>✦</i>
+        <span>دست‌ساز در اهواز</span><i>✦</i>
+        <span>هر قطعه، یک روایت</span><i>✦</i>
+        <span>طلا ۱۸ عیار</span><i>✦</i>
+        <span>طلای مشاهیر</span><i>✦</i>
+        <span>دست‌ساز در اهواز</span><i>✦</i>
+        <span>هر قطعه، یک روایت</span><i>✦</i>
+        <span>طلا ۱۸ عیار</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ==================== COLLECTION ==================== -->
+    <section class="collection section" id="collection">
+      <header class="section-head reveal">
+        <div>
+          <span class="eyebrow"><i></i> کالکشن</span>
+          <h2>قطعه‌های<br>امروز.</h2>
+        </div>
+        <p>
+          هر قطعه یک روایت دارد؛<br>
+          کدام به تو نزدیک‌تر است؟
+        </p>
+      </header>
+
+      <div class="toolbar reveal">
+        <div class="filters">
+          <button class="filter active" data-category="همه">همه</button>
+          <button class="filter" data-category="انگشتر">انگشتر</button>
+          <button class="filter" data-category="گردنبند">گردنبند</button>
+          <button class="filter" data-category="دستبند">دستبند</button>
+          <button class="filter" data-category="گوشواره">گوشواره</button>
+        </div>
+
+        <label class="search">
+          <span aria-hidden="true">⌕</span>
+          <input id="search-input" type="search"
+                 placeholder="دنبال چه قطعه‌ای هستی؟"
+                 aria-label="جست‌وجوی محصولات">
+        </label>
+      </div>
+
+      <div class="product-grid" id="product-grid"></div>
+
+      <p class="empty-message" id="empty-message" hidden>
+        <span class="empty-mark" aria-hidden="true">✦</span>
+        چیزی با این اسم پیدا نشد؛ یک عبارت دیگر امتحان کن.
+      </p>
+    </section>
+
+    <!-- ==================== STORY ==================== -->
+    <section class="story" id="story">
+      <span class="story-bg" aria-hidden="true">Atelier</span>
+
+      <div class="story-content reveal">
+        <span class="ornament" aria-hidden="true"></span>
+        <span class="eyebrow">— قصه</span>
+        <h2>کمتر،<br>اما <em>مانا</em>.</h2>
+        <p>
+          ما به طلایی باور داریم که سال‌ها بماند؛ با پوست و روزهایت بسازد؛
+          و هر بار پوشیدنش، حس تازه‌ای بدهد. در طلای مشاهیر، هر قطعه با دست
+          ساخته می‌شود، با حوصله — چون انتخابِ تو، ارزشِ وقت گذاشتن دارد.
+        </p>
+        <span class="story-signature">— طلای مشاهیر · اهواز</span>
+        <span class="ornament" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- ==================== VISIT ==================== -->
+    <section class="visit section" id="visit">
+      <header class="section-head reveal">
+        <div>
+          <span class="eyebrow"><i></i> دیدار</span>
+          <h2>به ما<br>سری <em>بزن</em>.</h2>
+        </div>
+        <p>
+          در قلب اهواز،<br>
+          جایی که طلا با تو حرف می‌زند.
+        </p>
+      </header>
+
+      <div class="visit-layout reveal">
+        <aside class="visit-card">
+          <div class="visit-row">
+            <span class="visit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+                <path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/>
+                <circle cx="12" cy="10" r="2.6"/>
+              </svg>
+            </span>
+            <div>
+              <span class="visit-label">نشانی</span>
+              <p>اهواز، گلستان، نبش خیابان دی</p>
+            </div>
+          </div>
+
+          <div class="visit-row">
+            <span class="visit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 2"/>
+              </svg>
+            </span>
+            <div>
+              <span class="visit-label">ساعت کاری</span>
+              <p>شنبه تا پنج‌شنبه — ۱۰:۰۰ تا ۲۱:۰۰</p>
+            </div>
+          </div>
+
+          <div class="visit-row">
+            <span class="visit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+                <rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"/>
+              </svg>
+            </span>
+            <div>
+              <span class="visit-label">ارتباط</span>
+              <p>
+                <a href="https://www.instagram.com/mashahirgold/"
+                   target="_blank" rel="noopener noreferrer">
+                  اینستاگرام @mashahirgold
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <div class="visit-actions">
+            <a class="btn btn-primary"
+               href="https://www.google.com/maps/search/?api=1&query=Ahvaz%20Golestan%20Dey%20Street"
+               target="_blank" rel="noopener noreferrer">
+              مسیریابی روی نقشه <span>↗</span>
+            </a>
+            <a class="btn btn-ghost"
+               href="https://www.instagram.com/mashahirgold/"
+               target="_blank" rel="noopener noreferrer">
+              پیام در اینستاگرام <span>↗</span>
+            </a>
+          </div>
+        </aside>
+
+        <div class="visit-map">
+          <iframe
+            title="نقشه‌ی محدوده‌ی طلای مشاهیر در اهواز"
+            src="https://www.google.com/maps?q=Ahvaz%20Golestan%20Dey%20Street&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+
+          <span class="visit-tag">طلای مشاهیر · اهواز</span>
+
+          <svg class="compass" viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="0.6"/>
+            <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="0.35" opacity=".7"/>
+            <path d="M50,7 L53,47 L93,50 L53,53 L50,93 L47,53 L7,50 L47,47 Z"
+                  fill="currentColor" opacity=".9"/>
+            <circle cx="50" cy="50" r="3.2" fill="var(--bg)"/>
+            <text x="50" y="5.4" text-anchor="middle" font-size="6"
+                  fill="currentColor" font-family="serif" letter-spacing="0.4">N</text>
+          </svg>
+
+          <i class="corner tl"></i>
+          <i class="corner tr"></i>
+          <i class="corner bl"></i>
+          <i class="corner br"></i>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span class="brand-text">طلای <b>مشاهیر</b></span>
+    </a>
+    <span>اهواز، گلستان — نبش دی</span>
+    <span>هر قطعه، یک روایت.</span>
+  </footer>
+</body>
+</html>
